@@ -9,12 +9,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Grow Medico — AI Hair Analysis & Treatment",
+  title: "Bonitaa - AI Hair Analysis & Treatment",
   description:
     "Get a personalised hair loss diagnosis and treatment plan in under 2 minutes. Trusted by 50,000+ patients. AI-powered scalp analysis by certified dermatologists.",
-  keywords: "hair loss treatment, hair fall solution, hair regrowth, alopecia, hair analysis, dermatologist",
+  keywords:
+    "hair loss treatment, hair fall solution, hair regrowth, alopecia, hair analysis, dermatologist",
   openGraph: {
-    title: "Grow Medico — Stop Hair Loss. Regrow Your Confidence.",
+    title: "Bonitaa - Stop Hair Loss. Regrow Your Confidence.",
     description: "Personalised AI-powered hair analysis and treatment plans.",
     type: "website",
   },

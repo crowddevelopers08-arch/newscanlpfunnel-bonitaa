@@ -70,7 +70,7 @@ export default function HeroSection({ onStart }: HeroSectionProps) {
               />
             </svg>
           </div>
-          <span className="text-lg font-bold tracking-tight">GrowMedico</span>
+          <span className="text-lg font-bold tracking-tight">Bonitaa</span>
         </div>
 
         <div className="hidden items-center gap-6 text-sm text-slate-400 sm:flex">

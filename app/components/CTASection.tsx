@@ -25,7 +25,7 @@ export default function CTASection({ onStart }: CTASectionProps) {
         </h2>
 
         <p className="text-teal-100 text-lg mb-8 max-w-lg mx-auto">
-          Join 50,000+ people who stopped hair loss and grew back their confidence with a personalised Grow Medico plan.
+          Join 50,000+ people who stopped hair loss and grew back their confidence with a personalised Bonitaa plan.
         </p>
 
         <button

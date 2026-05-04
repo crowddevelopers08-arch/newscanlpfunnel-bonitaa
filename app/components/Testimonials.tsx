@@ -13,7 +13,7 @@ const TESTIMONIALS = [
     avatar: "RS",
     avatarBg: "bg-blue-500",
     quote:
-      "I was losing hope when my hairline started receding at 30. After Grow Medico's personalised plan, I can see actual regrowth at my temples. My confidence is back!",
+      "I was losing hope when my hairline started receding at 30. After Bonitaa's personalised plan, I can see actual regrowth at my temples. My confidence is back!",
     beforeAfter: { before: "Stage IV", after: "Stage II" },
   },
   {
